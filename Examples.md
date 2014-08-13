@@ -2,9 +2,9 @@
 
 The library consists of global functions, non-global functions, and events.
 
-The non-global functions require the API script to be attached to an object in the mod. Preferably to the object that also has the script, which makes use of the library. The functions can then be accessed in the following manner:
+The non-global functions require the API script to be attached to an object in the mod, preferably to the object that also has the script, which makes use of the library. The functions can then be accessed in the following manner:
 ```
-Event YetAnotherEvent() ;UILIB_N is attached to the same object that this script is attached to
+Event SomeEvent() ;UILIB_N is attached to the same object that this script is attached to
 	String sInput = ((Self as Form) as UILIB_N).ShowTextInput("Title", "Initial text")
 EndEvent
 ```
