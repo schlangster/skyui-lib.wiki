@@ -7,7 +7,7 @@
 * ListMenu_SetData
 * ListMenu_Release
 * ShowList
-* NotificationMneu_PrepareArea
+* NotificationMenu_PrepareArea
 * ShowNotification
 * ShowNotificationIcon
 
