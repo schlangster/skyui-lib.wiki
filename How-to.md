@@ -1,5 +1,5 @@
 ## Installing
-1. Download the library
+1. Download the library archive
 2. Unpack the archive to /Skyrim/Data/
 
 ## Usage
