@@ -8,7 +8,8 @@ The recommended way to use the library is to attach the API script (UILIB_N, whe
 ## Packaging
 SkyUILib is designed to have its files included in mods that use it. The files can be supplied as an additional package alongside a mod, but they can also be included in the main mod package.
 
-Include the following files depending upon the version of the library you are using in your mod :
+Include the following files depending upon the version of the library you are using in your mod:
+
 **Version 1**
 ```
 Data/Interface/Exported/uilib/UILIB_1_notificationarea.swf
