@@ -116,5 +116,6 @@ EndEvent
 ```
 Event SomeEvent()
 	UILIB_N.ShowNotification("A message", "#FF3300")
+	UILIB_N.ShowNotificationIcon("Icon Notification", "testicon.swf", 0, "#3399FF")
 EndEvent
 ```
