@@ -1,8 +1,8 @@
-## Installing
+## Install
 1. Download the library archive
 2. Unpack the archive to /Skyrim/Data/
 
-## Usage
+## Use
 The recommended way to use the library is to attach the API script (UILIB_N, where N is replaced by the version number) to the same form as the one that your script, which will make use of the library, is attached to. The functions starting with Show (ShowTextInput, ShowList, etc.) can then be called in the following manner:
 ```
 Event SomeEvent()
@@ -21,7 +21,7 @@ EndEvent
 
 Icons used by ShowNotificationIcon should be placed in /Skyrim/Data/Interface/Exported/ since the icon path parameter is relative to the aforementioned folder.
 
-## Packaging
+## Package
 SkyUILib is designed to have its files included in mods that use it. The files can be supplied as an additional package alongside a mod, but they can also be included in the main mod package.
 
 Include the following files depending upon the version of the library you are using in your mod:
