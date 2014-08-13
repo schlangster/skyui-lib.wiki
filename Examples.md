@@ -18,7 +18,7 @@ EndEvent
 ```
 ```
 ;UILIB_N is attached to another object
-UILIB_N UILib = Game.GetFormFromFile(FORMID, "Mod.esp") as UILIB_N
+UILIB_N UILib = Game.GetFormFromFile(sFORMID, sPLUGINNAME) as UILIB_N
 String[] sOptions = new String[5]
 sOptions[0] = "First"
 sOptions[1] = "Second"
