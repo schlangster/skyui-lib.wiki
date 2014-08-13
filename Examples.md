@@ -113,6 +113,7 @@ Event YetAnotherEvent() ;UILIB_N is attached to the same object that this script
 EndEvent
 ```
 ## Notification area
+Global functions
 ```
 Event SomeEvent()
 	UILIB_N.ShowNotification("A message", "#FF3300")
