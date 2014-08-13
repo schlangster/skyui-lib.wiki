@@ -29,6 +29,7 @@ Registers akClient to receive OnTextInputOpen and OnTextInputClose events.
 - akClient - The form that will receive the events.
 
 **Since version 1**
+___
 
 ####`TextInputMenu_SetData(String asTitle = "", String asInitialText = "") Global`####
 
