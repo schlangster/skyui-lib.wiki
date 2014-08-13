@@ -19,6 +19,8 @@ Event SomeEvent()
 EndEvent
 ```
 
+Icons used by ShowNotificationIcon should be placed in /Skyrim/Data/Interface/Exported/ since the icon path parameter is relative to the aforementioned folder.
+
 ## Packaging
 SkyUILib is designed to have its files included in mods that use it. The files can be supplied as an additional package alongside a mod, but they can also be included in the main mod package.
 
