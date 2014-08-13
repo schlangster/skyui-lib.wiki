@@ -23,14 +23,11 @@ Icons used by ShowNotificationIcon should be placed in /Skyrim/Data/Interface/Ex
 
 The ShowNotification and ShowNotificationIcon functions support nested translations, which follow the pattern:
 ```
-"$Section1 {$InnerSection1} $Section2 {$InnerSection2}"
+"$Enemy hits you for {" + myDamage + "} damage."
 ```
 The different sections are then translated based on text files, which are placed in /Skyrim/Data/Interface/Translations/. The names of these text files follow the pattern ```MODNAME_LANGUAGE.txt```, for example ```TestMod_ENGLISH.txt```. The text files have to use the **UTF16 Little Endian (aka UCS-2 Little Endian) with BOM** encoding. These text files contain tab-separated string values that could look like this:
 ```
-$Section1 {}	The first section {}
-$Section2 {}	the second section {}
-$InnerSection1	 and 
-$InnerSection2	are separate
+$Enemy hits you for {} damage.	Enemy hits you for {} damage.
 ```
 The output in the game would then be:
 ```
