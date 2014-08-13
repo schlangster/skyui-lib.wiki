@@ -40,6 +40,7 @@ Sets the title and initial text of the text input menu.
 - asInitialText - The text that initially occupies the input box.
 
 **Since version 1**
+___
 
 ####`TextInputMenu_Release(Form akClient) Global`####
 
@@ -49,6 +50,7 @@ Unregisters akClient from receiving OnTextInputOpen and OnTextInputClose events.
 - akClient - The form that will receive the events.
 
 **Since version 1**
+___
 
 ####`String ShowTextInput(String asTitle = "", String asInitialText = "")`####
 
@@ -59,6 +61,7 @@ Shows a text input menu with the title and initial text passed to the function. 
 - asInitialText - The text that initially occupies the input box.
 
 **Since version 1**
+___
 
 ####`ListMenu_Open(Form akClient) Global`####
 
@@ -68,6 +71,7 @@ Registers akClient to receive OnListMenuOpen and OnListMenuClose events.
 - akClient - The form that will receive the events.
 
 **Since version 1**
+___
 
 ####`ListMenu_SetData(String asTitle = "", String[] asOptions, Int aiStartIndex, Int aiDefaultIndex) Global`####
 
@@ -80,6 +84,7 @@ Sets the title, the list of entries, the starting index, and the default index o
 - aiDefaultIndex - The index of the default entry.
 
 **Since version 1**
+___
 
 ####`ListMenu_Release(Form akClient) Global`####
 
@@ -89,6 +94,7 @@ Unregisters akClient from receiving OnListMenuOpen and OnListMenuClose events.
 - akClient - The form that will receive the events.
 
 **Since version 1**
+___
 
 ####`Int ShowList(String asTitle = "", String[] asOptions, Int aiStartIndex, Int aiDefaultIndex)`####
 
@@ -101,6 +107,7 @@ Shows a list menu with the title, list of entries, start index, and default inde
 - aiDefaultIndex - The index of the default entry.
 
 **Since version 1**
+___
 
 ####`Bool NotificationMenu_PrepareArea() Global`####
 
@@ -115,6 +122,7 @@ Shows the message passed to the function in the chosen color.
 - asColor - The color in hexadecimal.
 
 **Since version 1**
+___
 
 ####`ShowNotificationIcon(String asMessage, String asIconPath, Int aiIconFrame = 0, String asColor = "#FFFFFF") Global`####
 
@@ -127,6 +135,7 @@ Shows the message passed to the function in the chosen color. The icon passed to
 - asColor - The color in hexadecimal.
 
 **Since version 1**
+___
 
 # Events
 
@@ -141,6 +150,7 @@ The event sent when the text input menu is opened.
 - akSender - None.
 
 **Since version 1**
+___
 
 ####`OnTextInputClose(String asEventName, String asInput, Float afCancelled, Form akSender)`####
 
@@ -153,6 +163,7 @@ The event sent when the text input menu is closed.
 - akSender - None.
 
 **Since version 1**
+___
 
 ####`OnListMenuOpen(String asEventName, String asStringArg, Float afNumArg, Form akSender)`####
 
@@ -165,6 +176,7 @@ The event sent when the list menu is opened.
 - akSender - None.
 
 **Since version 1**
+___
 
 ####`OnListMenuClose(String asEventName, String asStringArg, Float afInput, Form akSender)`####
 
