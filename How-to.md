@@ -2,7 +2,7 @@
 1. Download the library
 2. Unpack the archive to /Skyrim/Data/
 
-## Using
+## Usage
 The recommended way to use the library is to attach the API script (UILIB_N, where N is replaced by the version number) to the same form as the one that your script, which will make use of the library, is attached to. The functions starting with Show (ShowTextInput, ShowList, etc.) can then be called in the following manner:
 ```
 Event SomeEvent()
