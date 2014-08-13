@@ -1,4 +1,4 @@
-NOTE: UILIB_N is a general variant of this library's API. For specific versions of the library you would then replace N with the version number. So UILIB_N becomes UILIB_1 for version 1 of the library.
+**NOTE: UILIB_N is a general variant of this library's API. For specific versions of the library you would then replace N with the version number. So UILIB_N becomes UILIB_1 for version 1 of the library.**
 
 The library consists of global functions, non-global functions, and events. Events and global functions can be accessed by any script in the following manner:
 ```
