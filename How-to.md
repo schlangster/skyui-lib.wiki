@@ -1,2 +1,2 @@
 ## Packaging ##
-SkyUILib is designed to have its files included in mods that use it. The files can be supplied as an additional package alongside a mod, but they can be included in the main mod package.
+SkyUILib is designed to have its files included in mods that use it. The files can be supplied as an additional package alongside a mod, but they can also be included in the main mod package.
