@@ -47,6 +47,13 @@ Event YetAnotherEvent() ;UILIB_N is attached to the same object that this script
 EndEvent
 ```
 ## Text input menu
+Non-global function
+```
+		Event YetAnotherEvent() ;UILIB_N is attached to the same object that this script is attached to
+			String sInput = ((Self as Form) as UILIB_N).ShowTextInput("Title", "Initial text")
+			Debug.Trace("Text input: " + sInput)
+		EndEvent
+```
 Events and global functions
 ```
 Event SomeEvent()
@@ -68,14 +75,20 @@ Event OnTextInputClose(String asEventName, String asText, Float afCancelled, For
 	EndIf
 EndEvent
 ```
+## List menu
 Non-global function
 ```
-		Event YetAnotherEvent() ;UILIB_N is attached to the same object that this script is attached to
-			String sInput = ((Self as Form) as UILIB_N).ShowTextInput("Title", "Initial text")
-			Debug.Trace("Text input: " + sInput)
-		EndEvent
+Event YetAnotherEvent() ;UILIB_N is attached to the same object that this script is attached to
+	String sOptions = new String[5]
+	sOptions[0] = "First"
+	sOptions[1] = "Second"
+	sOptions[2] = "Third"
+	sOptions[3] = "Fourth"
+	sOptions[4] = "Fifth"
+	Int iInput = ((Self as Form) as UILIB_N).ShowList("Title", "Initial text")
+	Debug.Trace("Selected entry: " + sOptions[iInput])
+EndEvent
 ```
-## List menu
 Events and global functions
 ```
 String[] sOptions
@@ -97,19 +110,6 @@ EndEvent
 Event OnListMenuClose(String asEventName, String asStringArg, Float afIndex, Form akSender)
 	UILIB_N.ListMenu_Release(Self)
 	Debug.Trace("Selected option: " + sOptions[afIndex as Int]) 
-EndEvent
-```
-Non-global function
-```
-Event YetAnotherEvent() ;UILIB_N is attached to the same object that this script is attached to
-	String sOptions = new String[5]
-	sOptions[0] = "First"
-	sOptions[1] = "Second"
-	sOptions[2] = "Third"
-	sOptions[3] = "Fourth"
-	sOptions[4] = "Fifth"
-	Int iInput = ((Self as Form) as UILIB_N).ShowList("Title", "Initial text")
-	Debug.Trace("Selected entry: " + sOptions[iInput])
 EndEvent
 ```
 ## Notification area
