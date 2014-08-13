@@ -76,7 +76,7 @@ Non-global function
 		EndEvent
 ```
 ## List menu
-Events and non-global functions
+Events and global functions
 ```
 String[] sOptions
 
