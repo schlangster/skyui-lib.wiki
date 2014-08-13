@@ -130,7 +130,7 @@ Shows the message passed to the function in the chosen color. The icon passed to
 
 **Parameters:**
 - asMessage - The message to be shown.
-- asIconPath - The path is relative to /Data/Interface/Exported/. Supported file formats include .dds and .swf.
+- asIconPath - The path is relative to /Data/Interface/Exported/. Supported file formats include .dds and .swf. The recommended icon size is 24px by 24px.
 - aiIconFrame - The frame in a .swf file to display.
 - asColor - The color in hexadecimal.
 
