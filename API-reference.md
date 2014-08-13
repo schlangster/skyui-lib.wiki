@@ -109,10 +109,6 @@ Shows a list menu with the title, list of entries, start index, and default inde
 **Since version 1**
 ___
 
-####`Bool NotificationMenu_PrepareArea() Global`####
-
-Injects the .swf file of the custom notification system. Returns true, if successful.
-
 ####`ShowNotification(String asMessage, String asColor = "#FFFFFF") Global`####
 
 Shows the message passed to the function in the chosen color.
