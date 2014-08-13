@@ -11,9 +11,12 @@ It is also possible to attach the API script to an object that is then shared by
 ```
 Quest Property UILib Auto ;Could be other types of objects, UILIB_N is attached to the object that this property is filled with
 
-;UILIB_N is attached to another object
-String sInput = (UILib as UILIB_N).ShowTextInput("Title", "Initial text")
-
+Event SomeEvent()
+	;UILIB_N is attached to another object
+	String sInput = (UILib as UILIB_N).ShowTextInput("Title", "Initial text")
+EndEvent
+```
+```
 ;UILIB_N is attached to another object
 UILIB_N UILib = Game.GetFormFromFile(FORMID, "Mod.esp") as UILIB_N
 String[] sOptions = new String[5]
