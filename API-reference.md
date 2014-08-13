@@ -3,12 +3,10 @@
 * TextInputMenu_SetData
 * TextInputMenu_Release
 * ShowTextInput
-
 * ListMenu_Open
 * ListMenu_SetData
 * ListMenu_Release
 * ShowList
-
 * NotificationMneu_PrepareArea
 * ShowNotification
 * ShowNotificationIcon
@@ -16,7 +14,6 @@
 ## Events
 * OnTextInputOpen
 * OnTextInputClose
-
 * OnListmenuOpen
 * OnListmenuClose
 
