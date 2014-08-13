@@ -25,7 +25,7 @@ EndEvent
 ```
 The non-global functions require the API script to be attached to an object in the mod. The functions can then be accessed in the following manner:
 ```
-Quest Property UILib Auto ;Could be other types of objects
+Quest Property UILib Auto ;Could be other types of objects, UILIB_N is attached to the object that this property is filled with
 
 Event SomeEvent() ;UILIB_N is attached to another object
 	String sInput = (UILib as UILIB_N).ShowTextInput("Title", "Initial text")
