@@ -88,6 +88,7 @@ sOptions[2] = "Third"
 sOptions[3] = "Fourth"
 sOptions[4] = "Fifth"
 Int iInput = ((Self as Form) as UILIB_N).ShowList("Title", "Initial text")
+Debug.Trace("Selected option: " + sOptions[iInput])
 ```
 Events and global functions
 ```
