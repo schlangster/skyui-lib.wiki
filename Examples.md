@@ -96,7 +96,7 @@ EndEvent
 
 Event OnListMenuClose(String asEventName, String asStringArg, Float afIndex, Form akSender)
 	UILIB_N.ListMenu_Release(Self)
-	Debug.Trace("Selected options: " + sOptions[afIndex as Int]) 
+	Debug.Trace("Selected option: " + sOptions[afIndex as Int]) 
 EndEvent
 ```
 Non-global function
