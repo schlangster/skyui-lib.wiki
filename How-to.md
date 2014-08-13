@@ -3,7 +3,21 @@
 2. Unpack the archive to /Skyrim/Data/
 
 ## Using
-The recommended way to use the library is to attach the API script (UILIB_N, where N is replaced by the version number) to the same form as the one your script, which will make use of the library, is attached to.
+The recommended way to use the library is to attach the API script (UILIB_N, where N is replaced by the version number) to the same form as the one that your script, which will make use of the library, is attached to. The functions starting with Show (ShowTextInput, ShowList, etc.) can then be called in the following manner:
+```
+Event SomeEvent()
+	String sResult = ((Self as Form) as UILIB_N).ShowTextInput("Title", "Initial message")
+	Int iResult = ((Self as Form) as UILIB_N).ShowList("Title", sOptions, 0, 3) ;sOptions is an initialized string array
+EndEvent
+```
+or
+```
+Event SomeEvent()
+	UILIB_N UILib = ((Self as Form) as UILIB_N)
+	String sResult = UILib.ShowTextInput("Title", "Initial message")
+	Int iResult = UILib.ShowList("Title", sOptions, 0, 3) ;sOptions is an initialized string array
+EndEvent
+```
 
 The ShowNotificationIcon function can display .dds and .swf files. These files should be placed in /Data/Interface/Exported/.
 
