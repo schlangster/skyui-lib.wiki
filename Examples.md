@@ -4,38 +4,33 @@ The library consists of global functions, non-global functions, and events.
 
 The non-global functions require the API script to be attached to an object in the mod, preferably to the object that also has the script, which makes use of the library. The functions can then be accessed in the following manner:
 ```
-Event SomeEvent() ;UILIB_N is attached to the same object that this script is attached to
-	String sInput = ((Self as Form) as UILIB_N).ShowTextInput("Title", "Initial text")
-EndEvent
+;UILIB_N is attached to the same object that this script is attached to
+String sInput = ((Self as Form) as UILIB_N).ShowTextInput("Title", "Initial text")
 ```
 It is also possible to attach the API script to an object that is then shared by all other scripts in the mod.
 ```
 Quest Property UILib Auto ;Could be other types of objects, UILIB_N is attached to the object that this property is filled with
 
-Event SomeEvent() ;UILIB_N is attached to another object
-	String sInput = (UILib as UILIB_N).ShowTextInput("Title", "Initial text")
-EndEvent
+;UILIB_N is attached to another object
+String sInput = (UILib as UILIB_N).ShowTextInput("Title", "Initial text")
 
-Event SomeOtherEvent() ;UILIB_N is attached to another object
-	UILIB_N UILib = Game.GetFormFromFile(FORMID, "Mod.esp") as UILIB_N
-	String[] sOptions = new String[5]
-	sOptions[0] = "First"
-	sOptions[1] = "Second"
-	sOptions[2] = "Third"
-	sOptions[3] = "Fourth"
-	sOptions[4] = "Fifth"
-	Int iInput = UILib.ShowList("Title", sOptions, 1, 3)
-EndEvent
-
+;UILIB_N is attached to another object
+UILIB_N UILib = Game.GetFormFromFile(FORMID, "Mod.esp") as UILIB_N
+String[] sOptions = new String[5]
+sOptions[0] = "First"
+sOptions[1] = "Second"
+sOptions[2] = "Third"
+sOptions[3] = "Fourth"
+sOptions[4] = "Fifth"
+Int iInput = UILib.ShowList("Title", sOptions, 1, 3)
 ```
 
 Events and global functions can be accessed by any script in the following manner:
 ```
+UILIB_N.ShowNotificationIcon("Icon Notification", "testicon.swf", 0, "#3399FF")
+```
+```
 Event SomeEvent()
-	UILIB_N.ShowNotificationIcon("Icon Notification", "testicon.swf", 0, "#3399FF")
-EndEvent
-
-Event SomeOtherEvent()
 	UILIB_N.TextInputMenu_Open(Self)
 EndEvent
 
@@ -55,10 +50,8 @@ EndEvent
 ## Text input menu
 Non-global function
 ```
-		Event YetAnotherEvent() ;UILIB_N is attached to the same object that this script is attached to
-			String sInput = ((Self as Form) as UILIB_N).ShowTextInput("Title", "Initial text")
-			Debug.Trace("Text input: " + sInput)
-		EndEvent
+;UILIB_N is attached to the same object that this script is attached to
+String sInput = ((Self as Form) as UILIB_N).ShowTextInput("Title", "Initial text")
 ```
 Events and global functions
 ```
@@ -84,16 +77,14 @@ EndEvent
 ## List menu
 Non-global function
 ```
-Event YetAnotherEvent() ;UILIB_N is attached to the same object that this script is attached to
-	String sOptions = new String[5]
-	sOptions[0] = "First"
-	sOptions[1] = "Second"
-	sOptions[2] = "Third"
-	sOptions[3] = "Fourth"
-	sOptions[4] = "Fifth"
-	Int iInput = ((Self as Form) as UILIB_N).ShowList("Title", "Initial text")
-	Debug.Trace("Selected entry: " + sOptions[iInput])
-EndEvent
+;UILIB_N is attached to the same object that this script is attached to
+String sOptions = new String[5]
+sOptions[0] = "First"
+sOptions[1] = "Second"
+sOptions[2] = "Third"
+sOptions[3] = "Fourth"
+sOptions[4] = "Fifth"
+Int iInput = ((Self as Form) as UILIB_N).ShowList("Title", "Initial text")
 ```
 Events and global functions
 ```
@@ -121,8 +112,6 @@ EndEvent
 ## Notification area
 Global functions
 ```
-Event SomeEvent()
-	UILIB_N.ShowNotification("A message", "#FF3300")
-	UILIB_N.ShowNotificationIcon("Icon Notification", "testicon.swf", 0, "#3399FF")
-EndEvent
+UILIB_N.ShowNotification("A message", "#FF3300")
+UILIB_N.ShowNotificationIcon("Icon Notification", "testicon.swf", 0, "#3399FF")
 ```
