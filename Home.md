@@ -4,7 +4,7 @@ This is a library that enables the use of various UI objects like text input men
 
 #### Archives
 
-Version 1
+
 
 #### Credits:
 schlangster, MrJack
