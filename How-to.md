@@ -21,6 +21,22 @@ EndEvent
 
 Icons used by ShowNotificationIcon should be placed in /Skyrim/Data/Interface/Exported/ since the icon path parameter is relative to the aforementioned folder.
 
+The ShowNotification and ShowNotificationIcon functions support nested translations, which follow the pattern:
+```
+"$Section1 {$InnerSection1} $Section2 {$InnerSection2}"
+```
+The different sections are then translated based on text files, which are placed in /Skyrim/Data/Interface/Translations/. The names of these text files follow the pattern ```MODNAME_LANGUAGE.txt```, for example ```TestMod_ENGLISH.txt```. The text files have to use the **UTF16 Little Endian (aka UCS-2 Little Endian) with BOM** encoding. These text files contain tab-separated string values that could look like this:
+```
+$Section1	The first section
+$Section2	the second section
+$InnerSection1	 and 
+$InnerSection2	are separate
+```
+The output in the game would then be:
+```
+The first section and the second section are separate
+```
+
 ## Package
 SkyUILib is designed to have its files included in mods that use it. The files can be supplied as an additional package alongside a mod, but they can also be included in the main mod package. The latter option is recommended.
 
