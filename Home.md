@@ -13,7 +13,7 @@ This is a library that enables the use of various UI objects like text input men
 
 #### Archives
 
-[Beta 1](https://drive.google.com/file/d/0B2O68LGoHfp2VzRQUWJXTkxnaWc/edit?usp=sharing)
+[Beta 1](https://drive.google.com/file/d/0B2O68LGoHfp2VzRQUWJXTkxnaWc/edit?usp=sharing) (For testing purposes only. Not to be redistributed in mods.)
 
 #### Credits:
 schlangster, MrJack
