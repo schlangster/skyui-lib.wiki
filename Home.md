@@ -12,8 +12,12 @@ This is a library that enables the use of various UI objects like text input men
 [SKSE](http://skse.silverlock.org)
 
 #### Archives
-[Beta 2](https://drive.google.com/file/d/0B2O68LGoHfp2U1pIN0NBXzR4Wlk/edit?usp=sharing) (For testing purposes only. Not to be redistributed in mods.)
-[Beta 1](https://drive.google.com/file/d/0B2O68LGoHfp2VzRQUWJXTkxnaWc/edit?usp=sharing) (For testing purposes only. Not to be redistributed in mods.)
+
+(For testing purposes only. Not to be redistributed in mods.)
+
+[Beta 2](https://drive.google.com/file/d/0B2O68LGoHfp2U1pIN0NBXzR4Wlk/edit?usp=sharing)
+
+[Beta 1](https://drive.google.com/file/d/0B2O68LGoHfp2VzRQUWJXTkxnaWc/edit?usp=sharing)
 
 #### Credits:
 schlangster, MrJack
