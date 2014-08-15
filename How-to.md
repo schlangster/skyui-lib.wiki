@@ -12,7 +12,7 @@ Int iResult = UILib.ShowList("Title", sOptions, 0, 3) ;sOptions is an initialize
 
 Icons used by ShowNotificationIcon should be placed in /Skyrim/Data/Interface/Exported/ since the icon path parameter is relative to the aforementioned folder.
 
-The ShowNotification and ShowNotificationIcon functions support nested translations, which follow the pattern:
+All the menus support nested translations, which follow the pattern:
 ```
 "$Enemy hits you for {" + myDamage + "} damage."
 ```
