@@ -8,6 +8,8 @@ The recommended way to use the library is to attach the API script (UILIB_N, whe
 UILIB_N UILib = ((Self as Form) as UILIB_N)
 String sResult = UILib.ShowTextInput("Title", "Initial message")
 Int iResult = UILib.ShowList("Title", sOptions, 0, 3) ;sOptions is an initialized string array
+UILib.ShowNotification("A message", "#FF3300")
+UILib.ShowNotificationIcon("Another message with an icon", "testicon.swf", 0, "#3399FF")
 ```
 
 Icons used by ShowNotificationIcon should be placed in ```/Skyrim/Data/Interface/Exported/``` since the icon path parameter is relative to the aforementioned folder.
