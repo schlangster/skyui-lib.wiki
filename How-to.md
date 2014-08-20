@@ -10,7 +10,7 @@ String sResult = UILib.ShowTextInput("Title", "Initial message")
 Int iResult = UILib.ShowList("Title", sOptions, 0, 3) ;sOptions is an initialized string array
 ```
 
-Icons used by ShowNotificationIcon should be placed in /Skyrim/Data/Interface/Exported/ since the icon path parameter is relative to the aforementioned folder.
+Icons used by ShowNotificationIcon should be placed in ```/Skyrim/Data/Interface/Exported/``` since the icon path parameter is relative to the aforementioned folder.
 
 All the menus support nested translations, which follow the pattern:
 ```
