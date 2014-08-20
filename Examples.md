@@ -114,8 +114,9 @@ Event OnListMenuClose(String asEventName, String asStringArg, Float afIndex, For
 EndEvent
 ```
 ## Notification area
-Global functions
+Non-global functions
 ```
-UILIB_N.ShowNotification("A message", "#FF3300")
-UILIB_N.ShowNotificationIcon("Icon Notification", "testicon.swf", 0, "#3399FF")
+;UILIB_N is attached to the same object that this script is attached to
+((Self as Form) as UILIB_N).ShowNotification("A message", "#FF3300")
+((Self as Form) as UILIB_N).ShowNotificationIcon("Another message with an icon", "testicon.swf", 0, "#3399FF")
 ```
