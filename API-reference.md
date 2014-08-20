@@ -108,7 +108,7 @@ Shows a list menu with the title, list of entries, start index, and default inde
 **Since version 1**
 ___
 
-####`ShowNotification(String asMessage, String asColor = "#FFFFFF") Global`####
+####`ShowNotification(String asMessage, String asColor = "#FFFFFF")`####
 
 Shows the message passed to the function in the chosen color.
 
@@ -119,7 +119,7 @@ Shows the message passed to the function in the chosen color.
 **Since version 1**
 ___
 
-####`ShowNotificationIcon(String asMessage, String asIconPath, Int aiIconFrame = 0, String asColor = "#FFFFFF") Global`####
+####`ShowNotificationIcon(String asMessage, String asIconPath, Int aiIconFrame = 0, String asColor = "#FFFFFF")`####
 
 Shows the message passed to the function in the chosen color. The icon passed to the function is also shown. If the icon path points at a .swf file, then aiIconFrame can be used to set which frame of that file to display.
 
