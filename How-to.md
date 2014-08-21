@@ -3,6 +3,8 @@
 2. Unpack the archive to /Skyrim/Data/
 
 ## Use
+**NOTE: The files in this library should never be modified as that could cause issues when multiple mods are using the library!**
+
 The recommended way to use the library is to attach the API script (UILIB_N, where N is replaced by the version number) to the same form as the one that your script, which will make use of the library, is attached to. The functions starting with **Show** (ShowTextInput, ShowList, etc.) can then be called in the following manner:
 ```
 UILIB_N UILib = ((Self as Form) as UILIB_N)
