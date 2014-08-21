@@ -53,7 +53,7 @@ ___
 
 ####`String ShowTextInput(String asTitle = "", String asInitialText = "")`####
 
-Shows a text input menu with the title and initial text passed to the function. Returns the text in the input box as a string when the menu is closed. If the user cancelled the input or an instance of the text input menu is already open, then the function returns "".
+Shows a text input menu with the title and initial text passed to the function. Returns the text in the input box as a string when the menu is closed. If the user cancelled the input or an instance of the text input menu is already open, then the function returns ```""```.
 
 **Parameters:**
 - asTitle - The title to be shown at the top of the menu.
