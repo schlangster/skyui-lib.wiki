@@ -101,7 +101,7 @@ Event SomeEvent()
 	sOptions[2] = "Third"
 	sOptions[3] = "Fourth"
 	sOptions[4] = "Fifth"
-	UILIB_N.TextInputMenu_Open(Self)
+	UILIB_N.ListMenu_Open(Self)
 EndEvent
 
 Event OnListMenuOpen(String asEventName, String asStringArg, Float afNumArg, Form akSender)
